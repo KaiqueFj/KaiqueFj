@@ -8,7 +8,7 @@ Fullstack Developer building scalable, high-performance applications
 </p>
 
 <p align="center">
-React · Next.js · Node.js · TypeScript · AWS · MongoDB · Mysql
+ Next.js · Node.js · TypeScript · Python · AWS · MongoDB · Mysql
 </p>
 
 
