@@ -4,7 +4,7 @@
 
 
 <p align="center">
-Fullstack Developer building scalable, high-performance applications 
+Software Engineer building scalable, high-performance applications 
 </p>
 
 <p align="center">
